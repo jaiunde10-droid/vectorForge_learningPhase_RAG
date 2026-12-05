@@ -1,6 +1,6 @@
 # vectorForge_learningPhase_RAG
 RAG based task of vector forge learning phase.
-
+video link:https://drive.google.com/file/d/1MjSeM3uQFA_G5a3OiwR4LmA1N0el9uIg/view?usp=drive_link
 # Retriever.py
 
 ## About
